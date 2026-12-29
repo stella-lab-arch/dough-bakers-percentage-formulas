@@ -1,0 +1,17 @@
+{
+  "yeast_multipliers_from_idy": {
+    "instant_dry_yeast": 1.0,
+    "active_dry_yeast": 1.25,
+    "fresh_cake_yeast": 3.0
+  },
+  "cold_ferment_39f_idy_pct": {
+    "24h": { "min_pct": 0.4, "max_pct": 0.5 },
+    "48h": { "min_pct": 0.2, "max_pct": 0.3 },
+    "72h": { "min_pct": 0.1, "max_pct": 0.15 }
+  },
+  "flour_grams_per_us_cup": {
+    "tipo_00": 127,
+    "all_purpose": 125,
+    "bread_flour": 127
+  }
+}
