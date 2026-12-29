@@ -1,0 +1,64 @@
+[
+  {
+    "style_id": "neapolitan-60-hour-poolish",
+    "name": "Neapolitan Pizza (High-Heat Oven)",
+    "hydration_pct": 63.0,
+    "salt_pct": 2.8,
+    "oil_pct": 0.0,
+    "sugar_pct": 0.0,
+    "yeast_idy_pct": 0.2,
+    "default_ball_weight_g": 250,
+    "recommended_oven_f": 850,
+    "flour_blend": "100% Tipo 00"
+  },
+  {
+    "style_id": "ny-style-48h-cold",
+    "name": "New York Style (Home Oven 48h Cold Ferment)",
+    "hydration_pct": 62.0,
+    "salt_pct": 2.2,
+    "oil_pct": 2.5,
+    "sugar_pct": 1.5,
+    "yeast_idy_pct": 0.25,
+    "default_ball_weight_g": 420,
+    "recommended_oven_f": 500,
+    "flour_blend": "100% High-Gluten / Bread Flour"
+  },
+  {
+    "style_id": "detroit-style-pan",
+    "name": "Detroit Style Pan Pizza",
+    "hydration_pct": 72.0,
+    "salt_pct": 2.5,
+    "oil_pct": 3.0,
+    "sugar_pct": 0.0,
+    "yeast_idy_pct": 0.5,
+    "default_ball_weight_g": 520,
+    "recommended_oven_f": 475,
+    "flour_blend": "100% Bread Flour"
+  },
+  {
+    "style_id": "sourdough-artisan-pizza",
+    "name": "Sourdough Pizza (100% Hydration Levain)",
+    "hydration_pct": 66.0,
+    "salt_pct": 2.5,
+    "oil_pct": 1.5,
+    "sugar_pct": 0.0,
+    "yeast_idy_pct": 0.0,
+    "starter_pct": 20.0,
+    "starter_hydration_pct": 100.0,
+    "default_ball_weight_g": 265,
+    "recommended_oven_f": 525,
+    "flour_blend": "70% Tipo 00 / 30% Bread Flour"
+  },
+  {
+    "style_id": "semolina-roman-crisp",
+    "name": "Semolina Blend Crisp Dough",
+    "hydration_pct": 64.0,
+    "salt_pct": 2.4,
+    "oil_pct": 2.0,
+    "sugar_pct": 0.5,
+    "yeast_idy_pct": 0.3,
+    "default_ball_weight_g": 270,
+    "recommended_oven_f": 500,
+    "flour_blend": "80% Tipo 00 / 20% Fine Durum Semolina"
+  }
+]
