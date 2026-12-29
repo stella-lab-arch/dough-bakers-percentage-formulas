@@ -1,0 +1,6 @@
+style_id,name,hydration_pct,salt_pct,oil_pct,sugar_pct,yeast_idy_pct,default_ball_weight_g,recommended_oven_f,flour_blend
+neapolitan-60-hour-poolish,Neapolitan Pizza (High-Heat Oven),63.0,2.8,0.0,0.0,0.2,250,850,100% Tipo 00
+ny-style-48h-cold,New York Style (Home Oven 48h Cold Ferment),62.0,2.2,2.5,1.5,0.25,420,500,100% High-Gluten / Bread Flour
+detroit-style-pan,Detroit Style Pan Pizza,72.0,2.5,3.0,0.0,0.5,520,475,100% Bread Flour
+sourdough-artisan-pizza,Sourdough Pizza (100% Hydration Levain),66.0,2.5,1.5,0.0,0.0,265,525,70% Tipo 00 / 30% Bread Flour
+semolina-roman-crisp,Semolina Blend Crisp Dough,64.0,2.4,2.0,0.5,0.3,270,500,80% Tipo 00 / 20% Fine Durum Semolina
